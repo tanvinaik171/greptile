@@ -5,6 +5,6 @@ def calculate_average(numbers):
     avg = total / len(numbers)
     return avg
 
-nums = [10, 20, 30, 40]
+nums = [10, 20, 30, 40}
 
 print("Average is: " + calculate_average(nums))
